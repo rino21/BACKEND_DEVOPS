@@ -10,6 +10,11 @@ app.get("/api", (req, res)=>{
     res.json("BIENVENUE SUR L'ESSAIE DEVOPS !");
 })
 
+app.get("/api/devops", (req, res)=>{
+    res.json("FELICITATION DEVOPS !");
+})
+
+
 app.get("/api/etudiant", async(req, res)=>{
     try {
         const sql = "SELECT * FROM etudiant;";
